@@ -17,6 +17,6 @@ The class also defines four constant integers to make the status more friendly.
 * **STATUS_IN_SETTINGS** (2) - VM is running, but only the settings window is displayed (-S parameter for 86Box)
 * **STATUS_PAUSED** (3) - VM is running, but it's paused
 
-Please note: if Status is 0 (STATUS_STOPPED), **the values stored in hWnd and Pid are not guaranteed to be accurate and must not be used!** They're updated once status changes for 0 to something else.
+Please note: if Status is 0 (STATUS_STOPPED), **the values stored in hWnd and Pid are not guaranteed to be accurate and must not be used!** They're updated once status changes from 0 to something else and then **should be accurate**. It may or may not be possible to enter an undefined state where a running VM may have an invalid hWnd and/or Pid, or even a wrong status. This will be solved if it's ever confirmed to be possible.
 
 There are two constructors, the default one, and one that takes four arguments (first three values above + Status). There's also a ToString() override and GetStatusString, which returns an appropriate string for each of the possible statuses (this is useful in the UI).
