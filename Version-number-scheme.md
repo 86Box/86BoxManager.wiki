@@ -1,0 +1,7 @@
+## Version number scheme
+
+The scheme I use follows the following pattern: **1.2.3**
+
+where 1 is the **major** number, 2 is **minor** and 3 is **revision**. Major number is only increased for major new releases with major code and UI changes (not that often). Minor is increased for minor releases with a maximum of two or three feature additions and bugfixes. Revision is increased only for bugfix releases.
+
+For pre-release versions, the **PRERELEASE** constant boolean in **Program.cs** must be changed to **true**. This will display the string "Pre-release" after the version number in the About dialog (from version 1.0.3 onwards). Only minor and major releases need to use the pre-release identifier, revisions do not.
