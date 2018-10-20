@@ -1,6 +1,6 @@
-## Version number scheme
+## Version numbers explained
 
-The scheme I use follows the following pattern: **1.2.3**
+The scheme I use follows the pattern **1.2.3** and is more or less similar to semantic versioning.
 
 where 1 is the **major** number, 2 is **minor** and 3 is **revision**. Major number is only increased for major new releases with major code and UI changes (not that often). Minor is increased for minor releases with a maximum of two or three feature additions and bugfixes. Revision is increased only for bugfix releases.
 
