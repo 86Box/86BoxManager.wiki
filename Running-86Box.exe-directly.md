@@ -8,4 +8,4 @@ Well, to provide you with some VM management features, the Manager has to keep t
 
 You'll also see a warning when you have a running VM and you try to close the Manager before closing the VM. This is related to the above situation, in the sense that if you close the Manager but keep the VM running, then restart the Manager, you'll hit the same issue I described above. Currently, you can either close the Manager anyway or cancel. In a future release, I'll add an option to also close any and all running VMs before closing the manager.
 
-So, long story short: if you intend to use the Manager to manage your 86Box VMs, **use only the Manager and avoid running 86Box.exe directly.**
+So, long story short: if you intend to use the Manager to manage your 86Box VMs, I recommend you **use only the Manager and avoid running 86Box.exe directly.** You're free to do otherwise, at your own risk of course.
