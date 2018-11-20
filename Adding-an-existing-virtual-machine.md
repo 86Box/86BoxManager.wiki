@@ -9,4 +9,6 @@ The Manager will automatically create a folder with this name in your virtual ma
 **3. Move your existing files to the newly created folder**  
 Now when you start this virtual machine, your existing config and nvr files will be used.
 
-And you're done.
+And you're done. 
+
+The altnernative is to move your VM folder to the folder where 86Box Manager keeps your VMs (default is "86Box VMs" in your user profile folder), then adding a VM with the same name as the folder you just moved. So for example, if you have a VM in a folder named "Windows 3.1", move that folder to your Manager VMs folder, then add a new VM with the name "Windows 3.1". Just like above, your VM will then be available to use in Manager.
