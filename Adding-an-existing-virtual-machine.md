@@ -1,5 +1,3 @@
-## Adding an existing virtual machine
-
 If you've already set up a virtual machine before you started using the Manager, you can still add it by following this procedure:
 
 **1. Click on the Add button to add a new virtual machine in the Manager**  
