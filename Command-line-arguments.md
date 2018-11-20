@@ -1,6 +1,6 @@
 ## Command line arguments
 
-Version 1.1.0 introduced support for command line arguments. You can use them by opening Command prompt (cmd.exe) and navigating to the folder where you keep 86Manager.exe, then you type `86manager <arguments>`.
+Version 1.1.0 introduced support for command line arguments. You can use them by opening Command prompt (cmd.exe) and navigating to the folder where you keep 86Manager.exe, then typing `86Manager <arguments>`.
 
 The following arguments are supported at this time:
 
