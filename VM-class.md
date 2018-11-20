@@ -1,4 +1,3 @@
-## VM class
 The VM class (in **VM.cs**) defines an object that holds important information about a particular virtual machine. This includes:
 
 * name (**Name**)
