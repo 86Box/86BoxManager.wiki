@@ -1,5 +1,3 @@
-## Starting virtual machines outside of Manager
-
 As you probably noticed, the Manager is a completely separate program that interacts with the main 86Box program (86Box.exe) to provide you some virtual machine management capabilities. This also means you can still bypass the Manager completely and start your virtual machines directly by running 86Box.exe with the appropriate -P command line argument.
 
 However, if you do this and then try to start the Manager, you'll get a warning saying this is a bad idea and the Manager will then close immediately. Why?
