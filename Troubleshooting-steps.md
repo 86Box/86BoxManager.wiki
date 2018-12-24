@@ -44,4 +44,4 @@ You can now start the Manager again. You should be informed that the settings ar
 
 ### **What now?**
 
-If you've tried all of the steps above and your problem is still not solved, you may submit a new issue here on GitHub or contact the developer (see `README.MD` for contact details).
+If you've tried all of the steps above and your problem is still not solved, you may submit a new issue here on GitHub or contact me (see `README.MD` for contact details). And as said at the start of this page, feel free to report any issues you deem serious enough to require fixing, especially if they involve data loss or they prevent you from using the Manager normally.
