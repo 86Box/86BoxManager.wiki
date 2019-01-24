@@ -1,0 +1,1 @@
+[Here](https://github.com/86Box/86BoxManager/releases).
