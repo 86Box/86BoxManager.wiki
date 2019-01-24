@@ -1,4 +1,4 @@
-Please consider the following procedure when you encounter a problem you think may be related to the Manager. Only report an issue on GitHub or contact me if you've completed this procedure and the problem did not go away. You may also report any issues you deem serious or even critical enough that they require my attention.
+Please consider the following procedure when you encounter a problem you think may be related to the Manager. Only report an issue on GitHub or contact me if you've completed this procedure and the problem did not go away, and the issue has not been reported yet (see the Issues page). You may also report any issues you deem serious or even critical enough that they require my attention.
 
 ### **1. Make sure it's actually a Manager problem and not an 86Box problem**
 
@@ -41,6 +41,10 @@ If you're having a problem with a particular virtual machine that step 5 didn't 
 First make sure the Manager is not running when performing this step. Then open up the Windows Registry Editor (`REGEDIT.EXE`) and confirm any security prompts that may appear. In the tree view on the left, navigate to **Computer\HKEY_CURRENT_USER\Software\86Box**. Make sure you've selected the 86Box key, then right-click on it and select "Delete". Click "Yes" once the warning appears, then close the Registry Editor.
 
 You can now start the Manager again. You should be informed that the settings are missing and you'll be asked to configure them now. Once you've done so, you can readd any virtual machines you've had before by setting the same names as before.
+
+### **8. See if your issue was already reported**
+
+Have a look at the Issues page here on GitHub and see if anyone reported a similar or identical issue before. If so, try following any potential troubleshooting steps in that issue before you submit a new one.
 
 ### **What now?**
 
