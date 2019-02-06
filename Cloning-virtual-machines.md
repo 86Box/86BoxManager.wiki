@@ -1,4 +1,4 @@
-You can quickly create a duplicate of an existing virtual machine by following this procedure:
+Since version 1.4.0 you can quickly create a duplicate of an existing virtual machine by following this procedure:
 
 **1. Right-click on the virtual machine you wish to clone and select "Clone"**  
 This brings up the "Clone a virtual machine" dialog.
