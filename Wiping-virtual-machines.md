@@ -1,0 +1,1 @@
+Since version 1.4.0, Manager allows you to "wipe" a virtual machine, which deletes its configuration file and the nvr folder. This can be useful in case your VM is acting up and you want to reset it back to defaults quickly. **Keep in mind you'll have to reconfigure the virtual machine and its BIOS afterwards.**
