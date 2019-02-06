@@ -2,4 +2,4 @@ Version 1.1.0 introduced support for command line arguments. You can use them by
 
 The following arguments are supported at this time:
 
-* `-S <VM name>`: starts the virtual machine specified once the Manager loads. You should always put the name into quotation marks to ensure it is treated as a single argument in case there are any spaces in it. Example: `86Manager -S "TestVM"` will start the VM named TestVM. If the specified VM cannot be found, the -S argument will be ignored.
+* `-S <VM name>`: starts the virtual machine specified once the Manager loads. You must put the name into quotation marks (") to ensure it is treated as a single argument in case there are any spaces in it. Example: `86Manager -S "Test VM"` will start the VM named "Test VM". If the specified VM cannot be found, an error will be displayed.
