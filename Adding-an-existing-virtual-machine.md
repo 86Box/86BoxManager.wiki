@@ -12,6 +12,6 @@ The Manager will automatically create a folder with this name in your virtual ma
 **4. Click on "Add"**
 Manager will copy over your files and you'll be informed if the operation was successful or not. If it wasn't, you'll end up with a fresh VM instead.
 
-And you're done. 
+And you're done. **Keep in mind you may need to update any paths to your disk images inside the config file.**
 
 The alternative is to manually move the files to your virtual machines folder, and add a new virtual machine with an appropriate name.
