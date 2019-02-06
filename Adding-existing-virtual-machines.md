@@ -1,4 +1,4 @@
-If you've already set up a virtual machine before you started using the Manager, you can import it into the Manager by following this procedure:
+Since version 1.4.0 you can quickly import existing virtual machine files into the Manager by following this procedure:
 
 **1. Click on the Add button to add a new virtual machine in the Manager**  
 This brings up the "Add a virtual machine" dialog.
@@ -12,6 +12,6 @@ The Manager will automatically create a folder with this name in your virtual ma
 **4. Click on "Add"**
 Manager will copy over your files and you'll be informed if the operation was successful or not. If it wasn't, you'll end up with a fresh VM instead.
 
-And you're done. **Keep in mind you may need to update any paths to your disk images inside the config file.**
+And you're done. This essentially creates a new virtual machine with the name you specify and copies the existing files you selected to its folder. **Keep in mind you may need to update any paths to your disk images inside the config file.**
 
 The alternative is to manually move the files to your virtual machines folder, and add a new virtual machine with an appropriate name.
