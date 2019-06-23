@@ -6,11 +6,11 @@ Not all steps may apply to your particular situation. Also consider that if you 
 
 This step generally applies to problems that seem related to virtual machines (ie. they appear "inside" the 86Box window). It may seem obvious to you at first glance, but there were cases where something seemed like a Manager issue, but turned out to be a problem with 86Box itself instead.
 
-If you're not sure, try running 86Box.exe directly with the appropriate -P parameter to start your VM without the Manager. If the problem persists, it's very likely an issue with 86Box, not the Manager, so please report it on the 86Box repo. If the problem goes away, it's likely a Manager problem, so continue with this procedure.
+If you're not sure, try running 86Box directly with the appropriate ```-P``` command line argument to start your VM without the Manager. If the problem persists, it's very likely an issue with 86Box, not the Manager, so please report it on the 86Box repo. If the problem goes away, it's likely a Manager problem, so continue with this procedure.
 
-### **2. Make sure you're using a compatible build of 86Box and have .NET Framework 4.0 installed**
+### **2. Make sure you're using a compatible build of 86Box and have .NET Framework 4.6 installed**
 
-The Manager requires 86Box 2.0 build 1799 or later since version 1.1.0. The reason for this is because earlier builds don't support all the features the Manager expects (ie. the API is not entirely compatible). Therefore, make sure you're using at least build 1799 of 86Box 2.0.
+The Manager requires 86Box 2.0 build 1799 or later. The reason for this is because earlier builds don't support all the features the Manager expects (ie. the API is not entirely compatible). Therefore, make sure you're using at least build 1799 of 86Box 2.0.
 
 .NET Framework 4.6 is required to run the Manager. If it runs, the problem lies elsewhere, and if you don't have the Framework installed, you'll probably get an error message explaining this to you. But just in case, check if .NET Framework 4.6 is actually installed (not the Client Profile, the full Framework). It is freely available for download from Microsoft.
 
@@ -24,7 +24,7 @@ If you're having a problem with Manager settings, you should try to reset them t
 
 ### **5. Make sure your folder paths are correct and valid**
 
-This applies to VM paths, the virtual machines folder, and 86Box.exe paths. Make sure the path actually exists (in some cases it should be created automatically by the Manager). If it doesn't, try creating it manually and see if the problem persists. Depending on your Windows configuration, you may need to adjust user permissions on these folders to allow the Manager to work properly.
+This applies to VM paths, the virtual machines folder, and ```86Box.exe``` paths. Make sure the path actually exists (it should be created automatically by the Manager). If it doesn't, try creating it manually and see if the problem persists. Depending on your Windows configuration, you may need to adjust user permissions on these folders to allow the Manager to work properly.
 
 Also make sure the path does not contain any invalid characters, though Windows should prevent you from using those anyway. Although the Manager supports Unicode characters in paths, it may be worth restricting the character set to ASCII only and changing the path to something else for troubleshooting purposes. Overly long paths should be avoided as well.
 
@@ -40,7 +40,7 @@ If you're having a problem with a particular virtual machine that step 5 didn't 
 
 **Also be aware that this step will reset all your Manager settings and delete all your virtual machines, though their files will remain in their respective folders.**
 
-First make sure the Manager is not running when performing this step. Then open up the Windows Registry Editor (`REGEDIT.EXE`) and confirm any security prompts that may appear. In the tree view on the left, navigate to **Computer\HKEY_CURRENT_USER\Software\86Box**. Make sure you've selected the 86Box key, then right-click on it and select "Delete". Click "Yes" once the warning appears, then close the Registry Editor.
+First make sure the Manager is not running when performing this step. Then open up the Windows Registry Editor (`REGEDIT.EXE`) and confirm any security prompts that may appear. In the tree view on the left, navigate to ```Computer\HKEY_CURRENT_USER\Software\86Box```. Make sure you've selected the 86Box key, then right-click on it and select "Delete". Click "Yes" once the warning appears, then close the Registry Editor.
 
 You can now start the Manager again. You should be informed that the settings are missing, you may reconfigure them however you like. Once you've done so, you can readd any virtual machines you've had before by setting the same names as before.
 
