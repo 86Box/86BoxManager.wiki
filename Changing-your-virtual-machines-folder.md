@@ -1,1 +1,3 @@
-If you wish to change the folder where you keep your virtual machines, you may do so in the settings. Currently, this means that only new virtual machine you create from this moment on will be put into the new folder. Any existing virtual machines you may have will remain in the previous folder and have to be moved manually. Also keep in mind you'll have to update your config files manually after relocating virtual machines to make sure all the paths inside are still correct.
+If you wish to change the folder where you keep your virtual machines, you may do so in the settings. Currently, this means that only new virtual machines you create from this moment on will be put into the new folder. Any existing virtual machines you may have will remain in the previous folder and have to be moved manually.
+
+Also keep in mind you'll have to update your config files manually after relocating virtual machines to make sure all the paths inside are still correct.
