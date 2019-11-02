@@ -10,9 +10,9 @@ If you're not sure, try running 86Box directly with the appropriate ```-P``` com
 
 ### **2. Make sure you're using a compatible build of 86Box and have .NET Framework 4.6 installed**
 
-The Manager requires 86Box 2.0 build 1799 or later. The reason for this is because earlier builds don't support all the features the Manager expects (ie. the API is not entirely compatible). Therefore, make sure you're using at least build 1799 of 86Box 2.0.
+The Manager requires 86Box 2.00 stable (build 2000) or later. The reason for this is because earlier builds don't support all the features the Manager expects (ie. the API is not entirely compatible). Although earlier builds will probably work as well to some extent, any issues coming from an unsupported configuration will be ignored.
 
-.NET Framework 4.6 is required to run the Manager. If it runs, the problem lies elsewhere, and if you don't have the Framework installed, you'll probably get an error message explaining this to you. But just in case, check if .NET Framework 4.6 is actually installed (not the Client Profile, the full Framework). It is freely available for download from Microsoft.
+.NET Framework 4.6 is required to run the Manager. If it runs, the problem lies elsewhere, and if you don't have the Framework installed, you'll probably get an error message explaining this to you. But just in case, check if .NET Framework 4.6 is actually installed. Download link is in the ```README```.
 
 ### **3. Make sure you're using the latest stable version of Manager**
 
@@ -26,9 +26,9 @@ If you're having a problem with Manager settings, you should try to reset them t
 
 This applies to VM paths, the virtual machines folder, and ```86Box.exe``` paths. Make sure the path actually exists (it should be created automatically by the Manager). If it doesn't, try creating it manually and see if the problem persists. Depending on your Windows configuration, you may need to adjust user permissions on these folders to allow the Manager to work properly.
 
-Also make sure the path does not contain any invalid characters, though Windows should prevent you from using those anyway. Although the Manager supports Unicode characters in paths, it may be worth restricting the character set to ASCII only and changing the path to something else for troubleshooting purposes. Overly long paths should be avoided as well.
+Also make sure the path does not contain any invalid characters, though Windows should prevent you from using those anyway. Although the Manager supports Unicode characters in paths, it may be worth restricting the character set to ASCII only, removing any spaces or other special characters, and changing the path to something else for troubleshooting purposes. Overly long paths should be avoided as well.
 
-You should also try moving the Manager executable (`86Manager.exe`) to a different folder.
+You can also try moving the Manager executable (`86Manager.exe`) to a different folder.
 
 ### **6. Try creating a new virtual machine**
 
