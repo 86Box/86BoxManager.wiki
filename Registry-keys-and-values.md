@@ -9,6 +9,8 @@ Version 1.x of Manager uses Windows registry to store its settings and the virtu
 * **MinimizeOnVMStart** (```REG_DWORD```): does the Manager window minimize when a VM is started
 * **MinimizeToTray** (```REG_DWORD```): does the Manager window minimize to the tray icon
 * **ShowConsole** (```REG_DWORD```): is a console window displayed when a VM starts
+* **SortColumn** (```REG_DWORD```): is the column by which the VM list is sorted
+* **SortOrder** (```REG_DWORD```): is the order (either ascending or descending) in which the VM list is sorted
 
 Virtual machines are stored in the **Virtual Machines** subkey. Every virtual machine is stored as a ```REG_BINARY``` value with the value name matching the VM's name. Same goes for the value's data. The VM object is serialized into binary form and stored in the registry value.
 
