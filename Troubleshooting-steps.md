@@ -10,7 +10,7 @@ If you're not sure, try running 86Box directly with the appropriate ```-P``` com
 
 ### **2. Make sure you're using a compatible build of 86Box and have .NET Framework 4.6 installed**
 
-The Manager requires 86Box 2.00 stable (build 2000) or later. The reason for this is because earlier builds don't support all the features the Manager expects (ie. the API is not entirely compatible). Although earlier builds will probably work as well to some extent, any issues coming from an unsupported configuration will be ignored.
+86Box Manager 1.6.1 or later requires 86Box 2.07 or later. The reason for this is because earlier builds of 86Box don't support all the features the Manager expects (ie. the API is not entirely compatible). Although earlier builds will probably work as well to some extent, any issues coming from an unsupported configuration will be ignored.
 
 .NET Framework 4.6 is required to run the Manager. If it runs, the problem lies elsewhere, and if you don't have the Framework installed, you'll probably get an error message explaining this to you. But just in case, check if .NET Framework 4.6 is actually installed. Download link is in the ```README```.
 
@@ -19,7 +19,6 @@ The Manager requires 86Box 2.00 stable (build 2000) or later. The reason for thi
 This is a rather obvious step, but there's a chance your problem was already fixed in a newer version of Manager (if it is available). So don't report issues if you're using an older version and didn't try the latest stable one. If you're using a pre-release version, consider going back to the latest stable version in case the problem appeared after that.
 
 ### **4. Make sure you've reset your Manager settings**
-
 If you're having a problem with Manager settings, you should try to reset them to their default values. Sometimes things can simply glitch out, and if the problem is gone after this step, it was probably a one-time glitch or something very rare that's hard to pinpoint. If it persists, continue with the procedure.
 
 ### **5. Make sure your folder paths are correct and valid**
