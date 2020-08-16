@@ -1,3 +1,3 @@
-`master` points to the latest stable release.  
-`vNext` is the main development branch that contains changes for the next release.  
-Other branches for features, releases and hotfixes are temporary and will be removed once they're merged into master and/or vNext.
+`master` contains the latest code.   
+Before every stable release, a `release/x.y.z` branch is created which contains code for that particular release only. From then on `master` contains everything to be included with the next release after that.   
+Other branches for features, releases and hotfixes are temporary and will be removed once they're no longer needed.
